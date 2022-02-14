@@ -1,0 +1,1 @@
+Construir un sitio web, en donde el usuario podrá registrar sus habilidades y servicios en una base de datos, para que luego puedan ser consultados por la comunidad interesada. 
