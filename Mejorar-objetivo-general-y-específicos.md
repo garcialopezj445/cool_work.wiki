@@ -4,7 +4,6 @@ Construir un sitio web, en donde el usuario podrá registrar sus habilidades y s
 # Objetivos específicos
 ●	Analizar los principales factores propuestos por el equipo de trabajo que están influyendo en el desempleo juvenil en Colombia para plantear una ayuda o solución mejor enfocada en la problemática.
 <br/>
-<br/>
 
 ●	Diseñar la base de datos donde se guardará la información de los usuarios y los registros que se hagan en el sitio web, haciendo uso del gestor de base de datos Oracle.
 <br/>
