@@ -1,0 +1,5 @@
+Problema:
+Con respecto al análisis de las posibles causas sobre el problema principal del proyecto, aplicando la metodología del diagrama Ishikawa  y Árbol de problemas . Se logró identificar un gran énfasis sobre las dificultades que tienen las empresas del sector colombiano en contratar personal. También, se presenció que las tendencias de los nuevos mercados apuntan a un mercado digital o en línea, cosa que de algún modo ha afectado a aquellos jóvenes que aún no se han lanzado a este nuevo mercado.
+
+Alcance:
+Con base a lo mencionado anteriormente, se ha planteado como estrategia de solución crear una página web donde aquellas personas que estén interesadas en buscar trabajo, puedan crear un perfil de usuario y registrar sus habilidades y servicios en la plataforma. De esta manera, la población podrá mirar esos registros de manera pública en la página web y contactar con el usuario en caso de necesitar sus servicios. Con esto se pretende hacer provecho de la tecnología para adentrar a las personas en las nuevas tendencias de mercado que hay en la actualidad, y a su vez, servir como ayuda para los usuarios en iniciar una vida laboral independiente.
