@@ -28,6 +28,14 @@ show user;
 
 # Creación de tablas
 
+drop table sexo_de_usuario;
+drop table_residencia_de_usuario;
+drop table categoria_de_servicio;
+drop table profesion;
+drop table usuario;
+drop table servicio;
+drop table profesion_usuario;
+
 create table sexo_de_usuario(
 	codigo_de_sexo varchar2(11),
 	nombre_de_sexo varchar2(11),
