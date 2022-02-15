@@ -1,0 +1,6 @@
+![](https://github.com/garcialopezj445/imagenesCoolWork/blob/main/dic_datos1.PNG)
+![](https://github.com/garcialopezj445/imagenesCoolWork/blob/main/dic_datos2.PNG)
+![](https://github.com/garcialopezj445/imagenesCoolWork/blob/main/dic_datos3.PNG)
+![](https://github.com/garcialopezj445/imagenesCoolWork/blob/main/dic_datos4.PNG)
+![](https://github.com/garcialopezj445/imagenesCoolWork/blob/main/dic_datos5.PNG)
+![](https://github.com/garcialopezj445/imagenesCoolWork/blob/main/dic_datos6.PNG)
